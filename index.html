@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AMAHS Techos Bien Hechos – Materiales de construcción de alta calidad: tejas, perfiles, cemento, malla electrosoldada y más. Llegamos a todo el Huila." />
+  <meta name="keywords" content="teja colonial, teja arquitectónica, teja master mil, perfil cuadrado, metaldeck acesco, cemento chiapas, malla electrosoldada, materiales construcción Huila" />
+  <title>AMAHS – Techos Bien Hechos | Materiales de Construcción</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ======================== HEADER / NAV ======================== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#inicio" class="nav__logo" id="logo-link">
+        <img src="logo.jpg" alt="AMAHS Techos Bien Hechos" class="nav__logo-img" id="logo-img" />
+      </a>
+      <!-- Desktop nav links (hidden on mobile via CSS) -->
+      <ul class="nav__menu nav__menu--desktop">
+        <li><a href="#inicio"    class="nav__link" id="nav-inicio-d">Inicio</a></li>
+        <li><a href="#productos" class="nav__link" id="nav-productos-d">Productos</a></li>
+        <li><a href="#galeria"   class="nav__link" id="nav-galeria-d">Galería</a></li>
+        <li><a href="#ventajas"  class="nav__link" id="nav-ventajas-d">Ventajas</a></li>
+        <li><a href="#contacto"  class="nav__link" id="nav-contacto-d">Contacto</a></li>
+      </ul>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ── MOBILE MENU OVERLAY ── -->
+  <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true">
+    <!-- Background noise/gradient layer -->
+    <div class="mobile-overlay__bg"></div>
+
+    <!-- Close button -->
+    <button class="mobile-overlay__close" id="mobile-close" aria-label="Cerrar menú">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+
+    <!-- Content panel -->
+    <div class="mobile-overlay__panel">
+
+      <!-- Brand top -->
+      <div class="mobile-overlay__brand">
+        <img src="logo.jpg" alt="AMAHS" class="mobile-overlay__logo" />
+        <div>
+          <span class="mobile-overlay__brand-name">AMAHS</span>
+          <span class="mobile-overlay__brand-sub">Techos Bien Hechos</span>
+        </div>
+      </div>
+
+      <!-- Links -->
+      <nav aria-label="Menú principal">
+        <ul class="mobile-overlay__menu" id="nav-menu">
+          <li class="mobile-overlay__item" style="--i:0">
+            <a href="#inicio"    class="nav__link mobile-overlay__link" id="nav-inicio">
+              <span class="mobile-overlay__num">01</span>
+              <span>Inicio</span>
+              <svg class="mobile-overlay__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </li>
+          <li class="mobile-overlay__item" style="--i:1">
+            <a href="#productos" class="nav__link mobile-overlay__link" id="nav-productos">
+              <span class="mobile-overlay__num">02</span>
+              <span>Productos</span>
+              <svg class="mobile-overlay__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </li>
+          <li class="mobile-overlay__item" style="--i:2">
+            <a href="#galeria"   class="nav__link mobile-overlay__link" id="nav-galeria">
+              <span class="mobile-overlay__num">03</span>
+              <span>Galería</span>
+              <svg class="mobile-overlay__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </li>
+          <li class="mobile-overlay__item" style="--i:3">
+            <a href="#ventajas"  class="nav__link mobile-overlay__link" id="nav-ventajas">
+              <span class="mobile-overlay__num">04</span>
+              <span>Ventajas</span>
+              <svg class="mobile-overlay__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </li>
+          <li class="mobile-overlay__item" style="--i:4">
+            <a href="#contacto"  class="nav__link mobile-overlay__link" id="nav-contacto">
+              <span class="mobile-overlay__num">05</span>
+              <span>Contacto</span>
+              <svg class="mobile-overlay__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Bottom CTA -->
+      <div class="mobile-overlay__footer">
+        <div class="footer__contact" id="footer-contact">
+          <h4>Contacto</h4>
+          <ul>
+            <li>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <a href="https://wa.me/573023189790" target="_blank">+57 302 318 9790</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <a href="https://wa.me/573023739601" target="_blank">+57 302 3739601</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <a href="mailto:infoamahs@gmail.com">infoamahs@gmail.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Carrera 4 # 11-120 Salida a Belarcázar, La Plata, Colombia, 415060
+            </li>
+          </ul>
+        </div>
+        <p class="mobile-overlay__tagline">Llegamos a todo el Huila sin costo de envío</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero" id="inicio">
+
+    <!-- LEFT panel: dark text -->
+    <div class="hero__left">
+      <div class="hero__left-inner">
+
+        <!-- Breadcrumb -->
+        <nav class="hero__breadcrumb" aria-label="Categoría">
+          <span>Tejas</span>
+          <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor"><path d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"/></svg>
+          <span>Perfiles</span>
+          <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor"><path d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"/></svg>
+          <span class="hero__breadcrumb--active">Construcción</span>
+        </nav>
+
+        <!-- Heading -->
+        <h1 class="hero__title" id="hero-title">
+          Materiales de<br />
+          <span class="hero__title--accent">Alta Resistencia</span><br />
+          para su Obra
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="hero__subtitle" id="hero-subtitle">
+          Expertos en materiales de construcción. Tejas, perfiles, cemento y más.
+          Llegamos a todo el Huila sin costo de envío.
+        </p>
+
+        <!-- CTAs -->
+        <div class="hero__ctas" id="hero-ctas">
+          <a href="#productos" class="btn btn--primary" id="cta-catalogo">
+            Ver más
+            <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+          </a>
+          <a href="https://wa.me/573023189790" target="_blank" class="hero__play-btn" id="hero-play" aria-label="Contáctanos por WhatsApp">
+            <span class="hero__play-ring"></span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <span class="hero__play-label">WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero__stats" id="hero-stats">
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-count="500">0</span><span class="hero__stat-plus">+</span>
+            <span class="hero__stat-label">Obras entregadas</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-count="7">0</span>
+            <span class="hero__stat-label">Líneas de producto</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-count="100">0</span><span class="hero__stat-plus">%</span>
+            <span class="hero__stat-label">Clientes satisfechos</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RIGHT panel: image -->
+    <div class="hero__right" id="hero-right">
+      <!-- Slider images stacked -->
+      <div class="hero__img-slider" id="hero-slider">
+        <img src="imagenes/9.jpg"  alt="Materiales de construcción AMAHS – Huila" class="hero__img active" id="hslide-0" />
+        <img src="imagenes/8.jpg"  alt="AMAHS – Durabilidad y calidad garantizada"  class="hero__img"        id="hslide-1" />
+        <img src="imagenes/10.jpg" alt="Tornillos fijadores – AMAHS Techos"         class="hero__img"        id="hslide-2" />
+      </div>
+
+      <!-- Diagonal overlay edge -->
+      <div class="hero__right-edge"></div>
+
+      <!-- Floating badge -->
+      <div class="hero__float-badge" id="hero-float-badge">
+        <img src="logo.jpg" alt="AMAHS logo" class="hero__float-logo" />
+        <div>
+          <span class="hero__float-name">AMAHS</span>
+          <span class="hero__float-sub">Techos Bien Hechos</span>
+        </div>
+      </div>
+
+      <!-- Slider dots -->
+      <div class="hero__slider-dots" id="slider-dots">
+        <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+        <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+        <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ======================== PRODUCTOS ======================== -->
+  <section class="productos section" id="productos">
+    <div class="container">
+      <div class="section__header" id="productos-header">
+        <span class="section__tag">Nuestro Catálogo</span>
+        <h2 class="section__title">Productos de <span class="accent">Primera Calidad</span></h2>
+        <p class="section__subtitle">Desde lo colonial hasta lo industrial, tenemos todo lo que su obra necesita.</p>
+      </div>
+
+      <div class="productos__filter" id="productos-filter">
+        <button class="filter-btn active" data-filter="all" id="filter-all">Todos</button>
+        <button class="filter-btn" data-filter="tejas" id="filter-tejas">Tejas</button>
+        <button class="filter-btn" data-filter="estructura" id="filter-estructura">Estructura</button>
+        <button class="filter-btn" data-filter="cemento" id="filter-cemento">Cementos</button>
+      </div>
+
+      <div class="productos__grid" id="productos-grid">
+
+        <!-- Teja Colonial -->
+        <article class="producto-card" data-category="tejas" id="card-teja-colonial">
+          <div class="producto-card__img-wrap">
+            <img src="imagenes/6.jpg" alt="Teja Colonial Black AMAHS" class="producto-card__img" loading="lazy" />
+            <span class="producto-card__badge">Popular</span>
+            <div class="producto-card__overlay">
+              <a href="https://wa.me/573023189790?text=Quiero%20informaci%C3%B3n%20sobre%20Teja%20Colonial" target="_blank" class="btn btn--sm btn--primary">Solicitar precio</a>
+            </div>
+          </div>
+          <div class="producto-card__body">
+            <span class="producto-card__tag">Tejas</span>
+            <h3 class="producto-card__name">Teja Colonial</h3>
+            <p class="producto-card__desc">Estilo clásico y moderno. Disponible en versión Black minimalista. Resistente a la intemperie, fácil instalación.</p>
+            <ul class="producto-card__specs">
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Alta durabilidad UV</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Diseño moderno y minimalista</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Resistente al granizo</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Teja Arquitectónica -->
+        <article class="producto-card" data-category="tejas" id="card-teja-arquitectonica">
+          <div class="producto-card__img-wrap">
+            <img src="imagenes/7.jpg" alt="Teja Arquitectónica Prepintada Aluzinc" class="producto-card__img" loading="lazy" />
+            <span class="producto-card__badge badge--red">Premium</span>
+            <div class="producto-card__overlay">
+              <a href="https://wa.me/573023189790?text=Quiero%20informaci%C3%B3n%20sobre%20Teja%20Arquitect%C3%B3nica" target="_blank" class="btn btn--sm btn--primary">Solicitar precio</a>
+            </div>
+          </div>
+          <div class="producto-card__body">
+            <span class="producto-card__tag">Tejas</span>
+            <h3 class="producto-card__name">Teja Arquitectónica</h3>
+            <p class="producto-card__desc">Prepintada / Aluzinc. Hasta 8 mt de largo, 1.10 mt de ancho. 8 crestas y 7 valles. Corte a la medida.</p>
+            <ul class="producto-card__specs">
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Corte a la medida</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Anticorrosión Aluzinc</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Variedad de colores</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Teja Master Mil -->
+        <article class="producto-card" data-category="tejas" id="card-teja-mastermil">
+          <div class="producto-card__img-wrap">
+            <img src="imagenes/9.jpg" alt="Teja Master Mil – Productos AMAHS" class="producto-card__img" loading="lazy" />
+            <span class="producto-card__badge badge--gold">Gama Alta</span>
+            <div class="producto-card__overlay">
+              <a href="https://wa.me/573023189790?text=Quiero%20informaci%C3%B3n%20sobre%20Teja%20Master%20Mil" target="_blank" class="btn btn--sm btn--primary">Solicitar precio</a>
+            </div>
+          </div>
+          <div class="producto-card__body">
+            <span class="producto-card__tag">Tejas</span>
+            <h3 class="producto-card__name">Teja Master Mil</h3>
+            <p class="producto-card__desc">Gama premium de alta durabilidad. Ideal para proyectos residenciales y comerciales que exigen lo mejor en acabados.</p>
+            <ul class="producto-card__specs">
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Resistencia superior</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Acabado premium</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Garantía de rendimiento</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Perfil Cuadrado -->
+        <article class="producto-card" data-category="estructura" id="card-perfil">
+          <div class="producto-card__img-wrap">
+            <img src="imagenes/5.jpg" alt="Perfil Cuadrado Estructural Calibre 20-18" class="producto-card__img" loading="lazy" />
+            <div class="producto-card__overlay">
+              <a href="https://wa.me/573023189790?text=Quiero%20informaci%C3%B3n%20sobre%20Perfil%20Cuadrado%20Estructural" target="_blank" class="btn btn--sm btn--primary">Solicitar precio</a>
+            </div>
+          </div>
+          <div class="producto-card__body">
+            <span class="producto-card__tag">Estructura</span>
+            <h3 class="producto-card__name">Perfil Cuadrado Estructural</h3>
+            <p class="producto-card__desc">Calibre 20 y 18. Corte a la medida desde 2 mt hasta 8 mt. Soporte y refuerzo para todo tipo de construcciones.</p>
+            <ul class="producto-card__specs">
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Corte a la medida</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Calibre 20 – 18</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Alta resistencia estructural</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Malla Electrosoldada -->
+        <article class="producto-card" data-category="estructura" id="card-malla">
+          <div class="producto-card__img-wrap">
+            <img src="imagenes/4.jpg" alt="Malla Electrosoldada AMAHS" class="producto-card__img" loading="lazy" />
+            <div class="producto-card__overlay">
+              <a href="https://wa.me/573023189790?text=Quiero%20informaci%C3%B3n%20sobre%20Malla%20Electrosoldada" target="_blank" class="btn btn--sm btn--primary">Solicitar precio</a>
+            </div>
+          </div>
+          <div class="producto-card__body">
+            <span class="producto-card__tag">Estructura</span>
+            <h3 class="producto-card__name">Malla Electrosoldada</h3>
+            <p class="producto-card__desc">Refuerzo de concretos, cimentaciones y muros de carga. Ideal para toda clase de obras de concreto estructural.</p>
+            <ul class="producto-card__specs">
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Refuerzo de concreto</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Cimentaciones sólidas</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Muros de carga</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Metaldeck Acesco -->
+        <article class="producto-card" data-category="estructura" id="card-metaldeck">
+          <div class="producto-card__img-wrap">
+            <img src="imagenes/3.jpg" alt="Refuerzo estructural Metaldeck" class="producto-card__img" loading="lazy" />
+            <span class="producto-card__badge">Industrial</span>
+            <div class="producto-card__overlay">
+              <a href="https://wa.me/573023189790?text=Quiero%20informaci%C3%B3n%20sobre%20Metaldeck%20Acesco" target="_blank" class="btn btn--sm btn--primary">Solicitar precio</a>
+            </div>
+          </div>
+          <div class="producto-card__body">
+            <span class="producto-card__tag">Estructura</span>
+            <h3 class="producto-card__name">Metaldeck Acesco</h3>
+            <p class="producto-card__desc">Sistema de cubierta metálica de alto desempeño. Ideal para estructuras industriales y comerciales de gran escala.</p>
+            <ul class="producto-card__specs">
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Sistema de alto desempeño</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Uso industrial y comercial</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Certificado Acesco</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Cementos Chiapas -->
+        <article class="producto-card" data-category="cemento" id="card-cemento-chiapas">
+          <div class="producto-card__img-wrap">
+            <img src="imagenes/1.jpg" alt="Cementos Chiapas San Marcos CEMEX" class="producto-card__img" loading="lazy" />
+            <div class="producto-card__overlay">
+              <a href="https://wa.me/573023189790?text=Quiero%20informaci%C3%B3n%20sobre%20Cementos%20Chiapas" target="_blank" class="btn btn--sm btn--primary">Solicitar precio</a>
+            </div>
+          </div>
+          <div class="producto-card__body">
+            <span class="producto-card__tag">Cementos</span>
+            <h3 class="producto-card__name">Cementos Chiapas</h3>
+            <p class="producto-card__desc">Cemento de alta resistencia y calidad superior. CEMEX y San Marcos. Certificación tipo UG uso general.</p>
+            <ul class="producto-card__specs">
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Saco 50 kg</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Calidad certificada</li>
+              <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Alta resistencia</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="productos__cta-wrap">
+        <a href="https://wa.me/573023189790?text=Hola%20AMAHS%2C%20quiero%20el%20cat%C3%A1logo%20completo" target="_blank" class="btn btn--primary btn--lg" id="btn-catalogo-completo">
+          Solicitar catálogo completo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== GALERÍA ======================== -->
+  <section class="galeria section" id="galeria">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Nuestras Obras</span>
+        <h2 class="section__title">Galería de <span class="accent">Proyectos</span></h2>
+        <p class="section__subtitle">Resultados reales con materiales de primera. Llegamos a todo el Huila.</p>
+      </div>
+      <div class="galeria__grid" id="galeria-grid">
+        <div class="galeria__item galeria__item--wide" id="gal-1">
+          <img src="imagenes/9.jpg" alt="Obra AMAHS – Tejas y perfiles para construcción" loading="lazy" />
+          <div class="galeria__item-overlay">
+            <span>Tejas y Perfiles para su construcción</span>
+          </div>
+        </div>
+        <div class="galeria__item" id="gal-2">
+          <img src="imagenes/6.jpg" alt="Teja Colonial Black instalada" loading="lazy" />
+          <div class="galeria__item-overlay">
+            <span>Teja Colonial Black</span>
+          </div>
+        </div>
+        <div class="galeria__item" id="gal-3">
+          <img src="imagenes/7.jpg" alt="Teja Arquitectónica Prepintada" loading="lazy" />
+          <div class="galeria__item-overlay">
+            <span>Teja Arquitectónica</span>
+          </div>
+        </div>
+        <div class="galeria__item" id="gal-4">
+          <img src="imagenes/4.jpg" alt="Malla electrosoldada AMAHS" loading="lazy" />
+          <div class="galeria__item-overlay">
+            <span>Malla Electrosoldada</span>
+          </div>
+        </div>
+        <div class="galeria__item galeria__item--tall" id="gal-5">
+          <img src="imagenes/8.jpg" alt="Durabilidad y calidad – AMAHS Techos Bien Hechos" loading="lazy" />
+          <div class="galeria__item-overlay">
+            <span>Durabilidad Garantizada</span>
+          </div>
+        </div>
+        <div class="galeria__item" id="gal-6">
+          <img src="imagenes/5.jpg" alt="Perfil cuadrado estructural AMAHS" loading="lazy" />
+          <div class="galeria__item-overlay">
+            <span>Perfil Estructural</span>
+          </div>
+        </div>
+        <div class="galeria__item" id="gal-7">
+          <img src="imagenes/10.jpg" alt="Tornillos fijadores para techo" loading="lazy" />
+          <div class="galeria__item-overlay">
+            <span>Tornillos Fijadores</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SEPARADOR DE SECCIÓN ── -->
+  <div class="section-divider" id="sec-divider-1">
+    <div class="section-divider__line"></div>
+    <div class="section-divider__badge">
+      <img src="logo.jpg" alt="AMAHS" class="section-divider__logo" />
+      <span>AMAHS · Techos Bien Hechos</span>
+    </div>
+    <div class="section-divider__line"></div>
+  </div>
+
+  <!-- ======================== VENTAJAS ======================== -->
+  <section class="ventajas section" id="ventajas">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">¿Por qué elegirnos?</span>
+        <h2 class="section__title">Ventajas <span class="accent">AMAHS</span></h2>
+        <p class="section__subtitle">Más que materiales, una solución completa para su obra.</p>
+      </div>
+      <div class="ventajas__grid" id="ventajas-grid">
+
+        <!-- Tarjeta 1 -->
+        <div class="ventaja-card" id="vent-1">
+          <span class="ventaja-card__num">01</span>
+          <div class="ventaja-card__icon-wrap">
+            <div class="ventaja-card__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M32 4L4 20v24l28 16 28-16V20L32 4z"/>
+                <path d="M32 4v36M4 20l28 16M60 20L32 36"/>
+              </svg>
+            </div>
+          </div>
+          <div class="ventaja-card__body">
+            <h3 class="ventaja-card__title">Alta Resistencia</h3>
+            <p class="ventaja-card__desc">Materiales probados para soportar las condiciones más exigentes: lluvia, sol, viento y temperatura extrema.</p>
+            <ul class="ventaja-card__tags">
+              <li>Anti-UV</li><li>Anti-granizo</li><li>Alta durabilidad</li>
+            </ul>
+          </div>
+          <div class="ventaja-card__line"></div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="ventaja-card" id="vent-2">
+          <span class="ventaja-card__num">02</span>
+          <div class="ventaja-card__icon-wrap">
+            <div class="ventaja-card__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="32" cy="32" r="26"/>
+                <path d="M32 16v16l10 6"/>
+              </svg>
+            </div>
+          </div>
+          <div class="ventaja-card__body">
+            <h3 class="ventaja-card__title">Disponibilidad Inmediata</h3>
+            <p class="ventaja-card__desc">Stock permanente de todos nuestros productos. Su obra no para por falta de materiales.</p>
+            <ul class="ventaja-card__tags">
+              <li>Stock en bodega</li><li>Entrega rápida</li><li>Sin esperas</li>
+            </ul>
+          </div>
+          <div class="ventaja-card__line"></div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="ventaja-card" id="vent-3">
+          <span class="ventaja-card__num">03</span>
+          <div class="ventaja-card__icon-wrap">
+            <div class="ventaja-card__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 34l12 14L54 16"/>
+              </svg>
+            </div>
+          </div>
+          <div class="ventaja-card__body">
+            <h3 class="ventaja-card__title">Precio Competitivo</h3>
+            <p class="ventaja-card__desc">Los mejores precios del mercado huilense. Sin costo de envío. Pago contraentrega disponible.</p>
+            <ul class="ventaja-card__tags">
+              <li>Envío gratis</li><li>Contraentrega</li><li>Mejor precio</li>
+            </ul>
+          </div>
+          <div class="ventaja-card__line"></div>
+        </div>
+
+        <!-- Tarjeta 4 -->
+        <div class="ventaja-card" id="vent-4">
+          <span class="ventaja-card__num">04</span>
+          <div class="ventaja-card__icon-wrap">
+            <div class="ventaja-card__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="32" cy="20" r="12"/>
+                <path d="M8 56c0-13.25 10.745-24 24-24s24 10.75 24 24"/>
+              </svg>
+            </div>
+          </div>
+          <div class="ventaja-card__body">
+            <h3 class="ventaja-card__title">Asesoría Técnica</h3>
+            <p class="ventaja-card__desc">Nuestro equipo le orienta en la selección del material ideal para cada tipo de proyecto y presupuesto.</p>
+            <ul class="ventaja-card__tags">
+              <li>Expertos</li><li>Personalizada</li><li>Sin costo</li>
+            </ul>
+          </div>
+          <div class="ventaja-card__line"></div>
+        </div>
+
+        <!-- Tarjeta 5 -->
+        <div class="ventaja-card" id="vent-5">
+          <span class="ventaja-card__num">05</span>
+          <div class="ventaja-card__icon-wrap">
+            <div class="ventaja-card__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="8" y="28" width="48" height="28" rx="4"/>
+                <path d="M20 28V20a12 12 0 0124 0v8"/>
+              </svg>
+            </div>
+          </div>
+          <div class="ventaja-card__body">
+            <h3 class="ventaja-card__title">Garantía de Calidad</h3>
+            <p class="ventaja-card__desc">Todos nuestros productos cuentan con certificaciones de calidad y garantía de rendimiento comprobado.</p>
+            <ul class="ventaja-card__tags">
+              <li>Certificados</li><li>Garantizados</li><li>Probados</li>
+            </ul>
+          </div>
+          <div class="ventaja-card__line"></div>
+        </div>
+
+        <!-- Tarjeta 6 -->
+        <div class="ventaja-card" id="vent-6">
+          <span class="ventaja-card__num">06</span>
+          <div class="ventaja-card__icon-wrap">
+            <div class="ventaja-card__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M56 20l-24 8-24-8 24-8 24 8z"/>
+                <path d="M8 20v16l24 8 24-8V20"/>
+                <path d="M32 28v16"/>
+              </svg>
+            </div>
+          </div>
+          <div class="ventaja-card__body">
+            <h3 class="ventaja-card__title">Entrega en Todo el Huila</h3>
+            <p class="ventaja-card__desc">Llegamos a todos los municipios del Huila sin costo de envío y con pagos contraentrega.</p>
+            <ul class="ventaja-card__tags">
+              <li>Todo el Huila</li><li>Sin costo envío</li><li>Domicilio</li>
+            </ul>
+          </div>
+          <div class="ventaja-card__line"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CTA BANNER ======================== -->
+  <section class="cta-banner" id="cta-banner">
+    <div class="cta-banner__split">
+      <div class="cta-banner__left">
+        <!-- Ripped border details will be styled via clip-path -->
+        <div class="cta-banner__rip-accent"></div>
+        <div class="cta-banner__image-wrap">
+          <img src="imagenes/11.jpg" alt="AMAHS Materiales de construcción" class="cta-banner__img" loading="lazy" />
+        </div>
+      </div>
+      <div class="cta-banner__right">
+        <div class="cta-banner__content-wrap">
+          <span class="cta-banner__tag">SU PROYECTO MERECE LO MEJOR</span>
+          <h2 class="cta-banner__title">¿Listo para construir su proyecto?</h2>
+          <p class="cta-banner__desc">
+            Solicite asesoría técnica gratuita y cotización inmediata. Ponemos a su disposición los mejores materiales con entrega a domicilio y despacho directo a toda la región.
+          </p>
+          <div class="cta-banner__btns">
+            <a href="https://wa.me/573023189790?text=Hola%20AMAHS%2C%20quiero%20asesor%C3%ADa%20t%C3%A9cnica%20gratuita" target="_blank" class="btn btn--primary btn--lg" id="cta-asesoria">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 6px; vertical-align: middle;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Solicita asesoría
+            </a>
+            <a href="tel:+573023739601" class="btn btn--outline btn--lg" id="cta-llamanos">Llámanos hoy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACTO ======================== -->
+  <section class="contacto section" id="contacto">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Comunícate con nosotros</span>
+        <h2 class="section__title">Contáctanos <span class="accent">Ahora</span></h2>
+        <p class="section__subtitle">Estamos listos para atenderle y resolver todas sus dudas.</p>
+      </div>
+      <div class="contacto__grid" id="contacto-grid">
+        <div class="contacto__info" id="contacto-info">
+          <!-- WhatsApp principal -->
+          <div class="contacto__card" id="contact-wa1">
+            <div class="contacto__card-icon contacto__card-icon--green">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </div>
+            <div>
+              <span class="contacto__card-label">WhatsApp Principal</span>
+              <a href="https://wa.me/573023189790" target="_blank" class="contacto__card-value">+57 302 318 9790</a>
+            </div>
+          </div>
+          <!-- WhatsApp secundario -->
+          <div class="contacto__card" id="contact-wa2">
+            <div class="contacto__card-icon contacto__card-icon--green">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </div>
+            <div>
+              <span class="contacto__card-label">WhatsApp Secundario</span>
+              <a href="https://wa.me/573023739601" target="_blank" class="contacto__card-value">302 3739601</a>
+            </div>
+          </div>
+          <!-- Email -->
+          <div class="contacto__card" id="contact-email">
+            <div class="contacto__card-icon contacto__card-icon--blue">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div>
+              <span class="contacto__card-label">Correo electrónico</span>
+              <a href="mailto:infoamahs@gmail.com" class="contacto__card-value">infoamahs@gmail.com</a>
+            </div>
+          </div>
+          <!-- Dirección -->
+          <div class="contacto__card" id="contact-location">
+            <div class="contacto__card-icon contacto__card-icon--red">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div>
+              <span class="contacto__card-label">Dirección</span>
+              <span class="contacto__card-value">Carrera 4 # 11-120 Salida a Belarcázar<br><small>La Plata, Colombia, 415060</small></span>
+            </div>
+          </div>
+          <!-- Redes sociales -->
+          <div class="contacto__social" id="contacto-social">
+            <a href="https://www.instagram.com/amahs_techos" target="_blank" class="social-btn" id="social-instagram" aria-label="Instagram @amahs_techos">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://wa.me/573023189790" target="_blank" class="social-btn social-btn--green" id="social-whatsapp" aria-label="WhatsApp AMAHS">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+            <a href="mailto:infoamahs@gmail.com" class="social-btn social-btn--email" id="social-email" aria-label="Email AMAHS">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="contacto__form" id="contact-form" novalidate>
+          <h3 class="contacto__form-title">Envíanos un mensaje</h3>
+          <div class="form-group" id="fg-nombre">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="¿Cómo te llamas?" required />
+          </div>
+          <div class="form-group" id="fg-telefono">
+            <label for="telefono">Teléfono / WhatsApp</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="3XX XXXXXXX" required />
+          </div>
+          <div class="form-group" id="fg-producto">
+            <label for="producto">Producto de interés</label>
+            <select id="producto" name="producto">
+              <option value="">Selecciona un producto…</option>
+              <option value="teja-colonial">Teja Colonial</option>
+              <option value="teja-arquitectonica">Teja Arquitectónica</option>
+              <option value="teja-master-mil">Teja Master Mil</option>
+              <option value="perfil-cuadrado">Perfil Cuadrado Estructural</option>
+              <option value="metaldeck">Metaldeck Acesco</option>
+              <option value="cemento">Cementos Chiapas</option>
+              <option value="malla">Malla Electrosoldada</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div class="form-group" id="fg-mensaje">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntenos sobre su proyecto…"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="btn-enviar-form">Enviar por WhatsApp</button>
+          <p class="contacto__form-note">Al enviar, será redirigido a WhatsApp para continuar la conversación.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer" id="footer">
+    <div class="footer__top container">
+      <div class="footer__brand" id="footer-brand">
+        <a href="#inicio">
+          <img src="logo.jpg" alt="AMAHS Techos Bien Hechos" class="footer__logo" id="footer-logo" />
+        </a>
+        <p class="footer__tagline">Techos Bien Hechos.<br />Materiales de primera para obras de primera.</p>
+        <p class="footer__reach">📍 Llegamos a todo el Huila – Sin costo de envío</p>
+      </div>
+      <div class="footer__links" id="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#ventajas">Ventajas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer__products" id="footer-products">
+        <h4>Productos</h4>
+        <ul>
+          <li>Teja Colonial</li>
+          <li>Teja Arquitectónica</li>
+          <li>Teja Master Mil</li>
+          <li>Perfil Cuadrado Estructural</li>
+          <li>Metaldeck Acesco</li>
+          <li>Cementos Chiapas</li>
+          <li>Malla Electrosoldada</li>
+        </ul>
+      </div>
+      <div class="footer__contact" id="footer-contact">
+        <h4>Contacto</h4>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <a href="https://wa.me/573023189790" target="_blank">+57 302 318 9790</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <a href="https://wa.me/573023739601" target="_blank">302 3739601</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <a href="mailto:infoamahs@gmail.com">infoamahs@gmail.com</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            Carrera 4 # 11-120 Salida a Belarcázar, La Plata, Colombia, 415060
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom" id="footer-bottom">
+      <div class="container footer__bottom-inner">
+        <p>© <span id="year"></span> AMAHS – Techos Bien Hechos. Todos los derechos reservados.</p>
+        <div class="footer__social" id="footer-social">
+          <a href="https://www.instagram.com/amahs_techos" target="_blank" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/amahs_techos" target="_blank" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/573023189790?text=Hola%20AMAHS%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20productos" target="_blank" class="whatsapp-float" id="whatsapp-float" aria-label="Contactar por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="whatsapp-float__tooltip">¡Escríbenos!</span>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
